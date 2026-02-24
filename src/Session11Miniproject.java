@@ -28,7 +28,7 @@ interface IMixable {
 }
 
 class Coffee extends Drink {
-    private boolean hasMilk;
+    boolean hasMilk;
 
     Coffee(String id, String name, double price){
         super(id,name,price);
@@ -54,7 +54,7 @@ class Coffee extends Drink {
 }
 
 class FruitJuice extends Drink implements IMixable{
-    private int discountPercent;
+    int discountPercent;
 
     FruitJuice(String id, String name, double price){
         super(id,name,price);
